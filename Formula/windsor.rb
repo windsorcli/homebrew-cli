@@ -5,21 +5,21 @@
 class Windsor < Formula
   desc "The Windsor Command Line Interface"
   homepage "https://windsorcli.github.io"
-  version "0.10.2"
+  version "0.10.3"
   license "MPL-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/windsorcli/cli/releases/download/v0.10.2/windsor_0.10.2_darwin_amd64.tar.gz"
-      sha256 "fe3b909f3944af97d6ec9ee35da0cab20c3c013e7b65964481e06b14751bc16d"
+      url "https://github.com/windsorcli/cli/releases/download/v0.10.3/windsor_0.10.3_darwin_amd64.tar.gz"
+      sha256 "1aba7f78853dc2f002159753503cb962ac00fe54f7d16c356c92c004553bf7d4"
 
       define_method(:install) do
         bin.install "windsor"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/windsorcli/cli/releases/download/v0.10.2/windsor_0.10.2_darwin_arm64.tar.gz"
-      sha256 "ce6402963ec9d1b2246e333ed9b1109b49f8bd3d80d67877cbceb65b4b815250"
+      url "https://github.com/windsorcli/cli/releases/download/v0.10.3/windsor_0.10.3_darwin_arm64.tar.gz"
+      sha256 "8bf7ae206b266d2ae245b843ea19f20e2a979985856181e277eae76715a204ca"
 
       define_method(:install) do
         bin.install "windsor"
@@ -29,15 +29,15 @@ class Windsor < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/windsorcli/cli/releases/download/v0.10.2/windsor_0.10.2_linux_amd64.tar.gz"
-      sha256 "8cdefcc285a5aa5e38f67661103922fe61994759f31f437297f2fbcf551d5ab7"
+      url "https://github.com/windsorcli/cli/releases/download/v0.10.3/windsor_0.10.3_linux_amd64.tar.gz"
+      sha256 "9311879ec6b756ea4e7307ec29320108a76569aa6014f04c4e45a6561277eea9"
       define_method(:install) do
         bin.install "windsor"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/windsorcli/cli/releases/download/v0.10.2/windsor_0.10.2_linux_arm64.tar.gz"
-      sha256 "ef266bac54e1a214225eee2fe622a2a2afdcbdfa5455443304012203c72e9183"
+      url "https://github.com/windsorcli/cli/releases/download/v0.10.3/windsor_0.10.3_linux_arm64.tar.gz"
+      sha256 "1672ab7ea9ee837d0e43ee782b0a4a7f00c48b799863d47b54efe1c2e97f27b8"
       define_method(:install) do
         bin.install "windsor"
       end
